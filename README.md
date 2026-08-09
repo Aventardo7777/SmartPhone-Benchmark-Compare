@@ -144,7 +144,7 @@ npx http-server -p 8080
   }
 ]
 ```
-> 提示：你可以按实际字段调整上述示例，例如增加 `antutuScore`、`geekbenchScore` 等跑分维度。
+
 
 ## 🎨 界面与交互设计
 ### 主页面布局
