@@ -31,7 +31,7 @@
 </p>
 <p align="center">
   <!-- 请替换为你的实际截图或 GIF 动图路径 -->
-  <img src="docs/screenshot-hero.png" alt="SmartPhone Benchmark Compare 主界面截图" width="90%">
+ <img width="2089" height="1318" alt="image" src="https://github.com/user-attachments/assets/940407d7-4ab5-4d97-93ef-c5863177ee05" />
 </p>
 
 ## 📖 目录
