@@ -1,0 +1,34 @@
+{
+  "iPhone 16 Pro Max": {
+    "brand": "Apple",
+    "cpu": "A18 Pro",
+    "screen": "6.9 OLED 120Hz",
+    "gpu": "6核Apple GPU",
+    "ram": "8GB",
+    "battery": "4685mAh"
+  },
+  "Galaxy S25 Ultra": {
+    "brand": "Samsung",
+    "cpu": "骁龙8至尊版",
+    "screen": "6.9 AMOLED 120Hz",
+    "gpu": "Adreno GPU",
+    "ram": "12GB",
+    "battery": "5000mAh"
+  },
+  "Xiaomi 15 Ultra": {
+    "brand": "Xiaomi",
+    "cpu": "骁龙8至尊版",
+    "screen": "2K LTPO AMOLED",
+    "gpu": "Adreno GPU",
+    "ram": "16GB",
+    "battery": "5410mAh"
+  },
+  "Mate 70 Pro": {
+    "brand": "Huawei",
+    "cpu": "麒麟9020",
+    "screen": "OLED LTPO",
+    "gpu": "Maleoon GPU",
+    "ram": "12GB",
+    "battery": "5050mAh"
+  }
+}
